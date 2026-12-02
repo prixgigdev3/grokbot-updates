@@ -1,0 +1,7 @@
+Grok Bot official assets, downloaded 2 Dec 2026
+grok-logo-mark.svg: Grok logo mark, inline SVG from site nav, https://grok.com/product/bot
+grokbot-x-avatar.jpg: official @bot (Grok Bot, verified business) X profile image, https://pbs.twimg.com/profile_images/2087219239275069440/KW6C403V_400x400.jpg (https://x.com/bot)
+grokbot-x-banner.jpg: official @bot X banner, https://pbs.twimg.com/profile_banners/2085838061347217408/1788389469/1500x500
+grokbot-og-image.png: Grok Bot page Open Graph image, https://grok.com/product/bot/opengraph-image.png
+grok-app-icon-512.png: Grok app icon, https://grok.com/icon-512x512.png
+bots/*.svg: official Grok Bot character marks (svg.grok-bot-mark), extracted unchanged with their computed colours from https://grok.com/product/bot
